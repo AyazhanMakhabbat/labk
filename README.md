@@ -1,6 +1,6 @@
 # Python tasks
 
-Автор: AyazhanMakhabbat
+Автор: Ayazhan Makhabbat
 
 Задачи по Python, написанные в стиле SOLID. Каждый набор задач лежит в своей ветке:
 
